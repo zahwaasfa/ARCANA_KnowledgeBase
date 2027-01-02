@@ -1,0 +1,38 @@
+# Rahasia
+.env
+.env.*
+!.env.example
+
+# Data privat kementerian (tetap ada di laptop, tidak ikut ke git)
+data/**
+!data/**/
+!data/**/.gitkeep
+documents/**
+!documents/.gitkeep
+docs/documents/**
+!docs/documents/.gitkeep
+
+# Turunan dari data privat: laporan, log tanya-jawab, evaluasi
+reports/
+evaluation/results/*
+!evaluation/results/.gitkeep
+evaluation/golden_set*
+evaluation/GOLDEN_SET_CHANGELOG.md
+evaluation/OPTIMIZATION_AUDIT.md
+evaluation/reference/
+TEST_REPORT.md
+docs/TIMELINE.md
+docs/PAKET_DAN_EVALUASI_MATRIKS.md
+docs/demo_notes_template.md
+*.pdf
+*.docx
+*.xlsx
+
+# Python / editor
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+*.zip
